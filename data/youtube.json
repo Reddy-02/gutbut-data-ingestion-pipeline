@@ -1,0 +1,40 @@
+[
+    {
+        "source_url": "https://www.youtube.com/watch?v=aircAruvnKk",
+        "source_type": "youtube",
+        "author": "3Blue1Brown",
+        "published_date": "2017-10-05T08:11:25-07:00",
+        "language": "en",
+        "region": "",
+        "topic_tags": [
+            "deep learning",
+            "neurons",
+            "layers",
+            "math",
+            "underlying"
+        ],
+        "trust_score": 0.45,
+        "content_chunks": [
+            "What are the neurons, why are there layers, and what is the math underlying it?Help fund future projects: https://www.patreon.com/3blue1brownWritten/interact..."
+        ]
+    },
+    {
+        "source_url": "https://www.youtube.com/watch?v=ukzFI9rgwfU",
+        "source_type": "youtube",
+        "author": "Simplilearn",
+        "published_date": "2018-09-19T07:57:02-07:00",
+        "language": "en",
+        "region": "",
+        "topic_tags": [
+            "AI",
+            "machine learning",
+            "machine",
+            "learning",
+            "simplilearn"
+        ],
+        "trust_score": 0.45,
+        "content_chunks": [
+            "\"️🔥 Michigan Engineering - Professional Certificate in AI and Machine Learning - https://www.simplilearn.com/professional-aiml-program?utm_campaign=ukzFI9rg..."
+        ]
+    }
+]
